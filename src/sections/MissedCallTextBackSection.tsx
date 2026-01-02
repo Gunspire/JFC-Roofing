@@ -27,8 +27,8 @@ function buildSms(opts: {
 }
 
 export function MissedCallTextBackSection() {
-  const [businessName, setBusinessName] = React.useState(BRAND.name);
-  const [callbackNumber, setCallbackNumber] = React.useState(BRAND.phoneDisplay);
+  const [businessName, setBusinessName] = React.useState<string>(BRAND.name);
+  const [callbackNumber, setCallbackNumber] = React.useState<string>(BRAND.phoneDisplay);
   const [timeframe, setTimeframe] = React.useState("30 minutes");
   const [includeQuoteLink, setIncludeQuoteLink] = React.useState(true);
 
